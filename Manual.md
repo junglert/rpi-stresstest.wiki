@@ -1,5 +1,3 @@
-# Manual
-
 CPU Stresstest for Raspberry Pi´s
 
 This is a bash based script. It´s maxing all cores to the highest frequency over a set time (in seconds) and saves the results in a CSV-file.
