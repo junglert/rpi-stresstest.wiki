@@ -1,5 +1,3 @@
-# How to:
-
 ### Install this git-repo:
 
      git clone https://github.com/junglert/rpi-stresstest.git
