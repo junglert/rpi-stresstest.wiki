@@ -3,6 +3,7 @@ This script targets the lack of userfriendly tools for the RaspberryPi.
 
 ## Single Board Computers
 * RaspberryPi 1 to 3b+ (working on all Pi´s)
+* soon testing on RaspberryPi 4b
 * Odroid C2
 * more to be tested
 
