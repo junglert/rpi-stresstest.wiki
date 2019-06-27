@@ -17,10 +17,3 @@ This script targets the lack of userfriendly tools for the RaspberryPi.
 | Pi 2b | | |
 | Pi 1b | | |
 | Odroid C2|1.5 GHz| |
-
-
-## Bash-Script
-
-This script was written in The Bourne-Again Shell.
-
-![](https://upload.wikimedia.org/wikipedia/commons/8/82/Gnu-bash-logo.svg)
