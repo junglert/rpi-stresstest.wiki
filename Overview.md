@@ -8,6 +8,17 @@ This script targets the lack of userfriendly tools for the RaspberryPi.
 * Odroid C2
 * more to be tested
 
+### Freqency overview
+| SBC | Base | Boost |
+| ------------- |:-------------:| -----:|
+|  Pi 4         | 1.5 GHz| NA |
+| Pi 3b+      | 1.4 GHz     |   |
+| Pi 3b | 1.2 GHz   |     |
+| Pi 2b | | |
+| Pi 1b | | |
+| Odroid C2|1.5 GHz| |
+
+
 ## Bash-Script
 
 This script was written in The Bourne-Again Shell.
