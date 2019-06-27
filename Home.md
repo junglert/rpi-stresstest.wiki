@@ -6,4 +6,4 @@ The lack of easy stresstests online was one of the major points for me to start 
 
 
 
-### Click the menu-points on the right to get started with stressing your Pi.
+### Click the menu-points [How to](https://github.com/junglert/rpi-stresstest/wiki/How-to) and [Overview](https://github.com/junglert/rpi-stresstest/wiki/Overview) to get started with stressing your Pi.
