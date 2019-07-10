@@ -16,6 +16,7 @@ This script targets the lack of userfriendly tools for the RaspberryPi.
 | Pi 3b | 1.2 GHz   |     |
 | Pi 2b | | |
 | Pi 1b | | |
+| Pi Zero W | 700 MHz | 1 GHz |
 | Odroid C2|1.5 GHz| |
 
 
