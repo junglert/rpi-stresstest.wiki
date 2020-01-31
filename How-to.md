@@ -2,13 +2,9 @@
 
      git clone https://github.com/junglert/rpi-stresstest.git
 
-### Install the needed package:
-
-     sudo apt-get install stress
-
 ### Exec the script, you may have to change the permissions with
 
-     chmod 777 ./stresstest.sh
+     chmod +x ./stresstest.sh
 
 ### After you changed the permissions exec the script:
 
